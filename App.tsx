@@ -5,14 +5,14 @@
 
 import React, { useState, useEffect } from "react";
 import { Artwork, Collection, ArtistProfile, ArtworkMedium } from "./types";
-import { INITIAL_ARTIST, INITIAL_COLLECTIONS, INITIAL_ARTWORKS } from "./data/starterArt";
+import { INITIAL_ARTIST, INITIAL_COLLECTIONS, INITIAL_ARTWORKS } from "./starterArt";
 
 // Import components
-import ArtistHeader from "./components/ArtistHeader";
-import CollectionsManager from "./components/CollectionsManager";
-import ArtworkCard from "./components/ArtworkCard";
-import AddArtworkModal from "./components/AddArtworkModal";
-import ArtworkDetailsModal from "./components/ArtworkDetailsModal";
+import ArtistHeader from "./ArtistHeader";
+import CollectionsManager from "./CollectionsManager";
+import ArtworkCard from "./ArtworkCard";
+import AddArtworkModal from "./AddArtworkModal";
+import ArtworkDetailsModal from "./ArtworkDetailsModal";
 
 // Import Icons
 import {
