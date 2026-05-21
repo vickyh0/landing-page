@@ -1,0 +1,6 @@
+{
+  "name": "Art Portfolio Hub",
+  "description": "An elegant, interactive portfolio application for artists to upload, tag, organize and display their creative works in curated collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
